@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal Notes, To-do list, etc
+experiments/diff_phrases.txt
